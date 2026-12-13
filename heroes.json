@@ -1,0 +1,4981 @@
+[
+  {
+    "id": "akai",
+    "name": "Akai",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 74,
+      "legend": 74,
+      "mythic": 74
+    },
+    "banPriorityByRank": {
+      "epic": 20,
+      "legend": 20,
+      "mythic": 20
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling",
+      "hirara"
+    ],
+    "synergies": [
+      "valentina",
+      "wanwan",
+      "yve",
+      "zetian",
+      "obsidia"
+    ]
+  },
+  {
+    "id": "alice",
+    "name": "Alice",
+    "roles": [
+      "Tank",
+      "Mage"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 22,
+      "mythic": 16
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia",
+      "fanny"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 10,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 88,
+      "legend": 88,
+      "mythic": 88
+    },
+    "banPriorityByRank": {
+      "epic": 72,
+      "legend": 72,
+      "mythic": 72
+    },
+    "counters": [
+      "pharsa",
+      "odette",
+      "yve",
+      "cecilion",
+      "fanny",
+      "joy"
+    ],
+    "synergies": [
+      "valentina",
+      "wanwan",
+      "yve",
+      "zetian",
+      "obsidia"
+    ]
+  },
+  {
+    "id": "barats",
+    "name": "Barats",
+    "roles": [
+      "Tank",
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 76,
+      "legend": 76,
+      "mythic": 76
+    },
+    "banPriorityByRank": {
+      "epic": 25,
+      "legend": 25,
+      "mythic": 25
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "baxia",
+    "name": "Baxia",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Jungle",
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 79,
+      "mythic": 79
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "esmeralda",
+      "uranus",
+      "yu_zhong",
+      "estes",
+      "angela",
+      "kalea"
+    ],
+    "synergies": [
+      "yve",
+      "atlas",
+      "pharsa"
+    ]
+  },
+  {
+    "id": "belerick",
+    "name": "Belerick",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 18,
+      "legend": 12,
+      "mythic": 6
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "ling",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "edith",
+    "name": "Edith",
+    "roles": [
+      "Tank",
+      "Marksman"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "HYBRID",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 85,
+      "legend": 85,
+      "mythic": 85
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "hirara",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "valentina",
+      "wanwan",
+      "chip",
+      "khufra",
+      "yve"
+    ]
+  },
+  {
+    "id": "esmeralda",
+    "name": "Esmeralda",
+    "roles": [
+      "Tank",
+      "Mage"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 85,
+      "legend": 80,
+      "mythic": 74
+    },
+    "banPriorityByRank": {
+      "epic": 41,
+      "legend": 35,
+      "mythic": 29
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia",
+      "fanny"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "angela",
+      "carmilla"
+    ]
+  },
+  {
+    "id": "franco",
+    "name": "Franco",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 10,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 82,
+      "mythic": 76
+    },
+    "banPriorityByRank": {
+      "epic": 51,
+      "legend": 45,
+      "mythic": 39
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "xavier",
+      "cecilion",
+      "lesley"
+    ],
+    "synergies": [
+      "valentina",
+      "wanwan",
+      "yve",
+      "zetian",
+      "obsidia"
+    ]
+  },
+  {
+    "id": "gatotkaca",
+    "name": "Gatotkaca",
+    "roles": [
+      "Tank",
+      "Fighter"
+    ],
+    "lanes": [
+      "Roam",
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling",
+      "hirara",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "gloo",
+    "name": "Gloo",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 50,
+      "legend": 50,
+      "mythic": 50
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "benedetta",
+      "joy",
+      "hirara",
+      "wanwan"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "grock",
+    "name": "Grock",
+    "roles": [
+      "Tank",
+      "Fighter"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 34,
+      "legend": 28,
+      "mythic": 22
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "fanny",
+      "joy"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "hylos",
+    "name": "Hylos",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 73,
+      "mythic": 67
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "ling",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "johnson",
+    "name": "Johnson",
+    "roles": [
+      "Tank",
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "khufra",
+    "name": "Khufra",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 10,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 90,
+      "legend": 90,
+      "mythic": 90
+    },
+    "banPriorityByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "gusion",
+      "hayabusa",
+      "lancelot",
+      "benedetta"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "hirara"
+    ]
+  },
+  {
+    "id": "minotaur",
+    "name": "Minotaur",
+    "roles": [
+      "Tank",
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 22,
+      "legend": 16,
+      "mythic": 10
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "tigreal",
+    "name": "Tigreal",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 10,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 93,
+      "legend": 88,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 71,
+      "legend": 65,
+      "mythic": 59
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "harley",
+      "hirara"
+    ],
+    "synergies": [
+      "wanwan",
+      "valentina",
+      "chou",
+      "yve",
+      "obsidia"
+    ]
+  },
+  {
+    "id": "uranus",
+    "name": "Uranus",
+    "roles": [
+      "Tank"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 81,
+      "mythic": 75
+    },
+    "banPriorityByRank": {
+      "epic": 38,
+      "legend": 32,
+      "mythic": 26
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling"
+    ],
+    "synergies": [
+      "estes",
+      "fanny",
+      "ling",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "aldous",
+    "name": "Aldous",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "hanabi",
+      "irithel",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "angela"
+    ]
+  },
+  {
+    "id": "alpha",
+    "name": "Alpha",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "alucard",
+    "name": "Alucard",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 67,
+      "legend": 62,
+      "mythic": 56
+    },
+    "banPriorityByRank": {
+      "epic": 18,
+      "legend": 12,
+      "mythic": 6
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "argus",
+    "name": "Argus",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "angela"
+    ]
+  },
+  {
+    "id": "arlott",
+    "name": "Arlott",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 87,
+      "mythic": 87
+    },
+    "banPriorityByRank": {
+      "epic": 60,
+      "legend": 60,
+      "mythic": 60
+    },
+    "counters": [
+      "wanwan",
+      "beatrix",
+      "melissa",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "aulus",
+    "name": "Aulus",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "badang",
+    "name": "Badang",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Roam",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 76,
+      "legend": 76,
+      "mythic": 76
+    },
+    "banPriorityByRank": {
+      "epic": 25,
+      "legend": 25,
+      "mythic": 25
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "hirara",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "balmond",
+    "name": "Balmond",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 73,
+      "legend": 68,
+      "mythic": 62
+    },
+    "banPriorityByRank": {
+      "epic": 20,
+      "legend": 14,
+      "mythic": 8
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "bane",
+    "name": "Bane",
+    "roles": [
+      "Fighter",
+      "Mage"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "HYBRID",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 22,
+      "legend": 16,
+      "mythic": 10
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "chou",
+    "name": "Chou",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 89,
+      "legend": 89,
+      "mythic": 89
+    },
+    "banPriorityByRank": {
+      "epic": 70,
+      "legend": 70,
+      "mythic": 70
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "gusion",
+      "hayabusa",
+      "hirara"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "chip",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "cici",
+    "name": "Cici",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 83,
+      "mythic": 83
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "estes"
+    ]
+  },
+  {
+    "id": "dyrroth",
+    "name": "Dyrroth",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 79,
+      "mythic": 79
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 28,
+      "mythic": 28
+    },
+    "counters": [
+      "esmeralda",
+      "uranus",
+      "terizla",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "fredrinn",
+    "name": "Fredrinn",
+    "roles": [
+      "Fighter",
+      "Tank"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 85,
+      "legend": 85,
+      "mythic": 85
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "freya",
+    "name": "Freya",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 70,
+      "legend": 65,
+      "mythic": 59
+    },
+    "banPriorityByRank": {
+      "epic": 18,
+      "legend": 12,
+      "mythic": 6
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "guinevere",
+    "name": "Guinevere",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 22,
+      "mythic": 16
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "irithel",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "hilda",
+    "name": "Hilda",
+    "roles": [
+      "Fighter",
+      "Tank"
+    ],
+    "lanes": [
+      "Roam",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 73,
+      "mythic": 67
+    },
+    "banPriorityByRank": {
+      "epic": 22,
+      "legend": 16,
+      "mythic": 10
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "jawhead",
+    "name": "Jawhead",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "lesley",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "khaleed",
+    "name": "Khaleed",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Roam",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 77,
+      "mythic": 71
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "lapu_lapu",
+    "name": "Lapu-Lapu",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 20,
+      "legend": 14,
+      "mythic": 8
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "leomord",
+    "name": "Leomord",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 72,
+      "legend": 67,
+      "mythic": 61
+    },
+    "banPriorityByRank": {
+      "epic": 18,
+      "legend": 12,
+      "mythic": 6
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "lukas",
+    "name": "Lukas",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 45,
+      "legend": 45,
+      "mythic": 45
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "martis",
+    "name": "Martis",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "masha",
+    "name": "Masha",
+    "roles": [
+      "Fighter",
+      "Tank"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "minsitthar",
+    "name": "Minsitthar",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 77,
+      "mythic": 77
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "benedetta",
+      "gusion",
+      "hirara"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "wanwan",
+      "yve"
+    ]
+  },
+  {
+    "id": "paquito",
+    "name": "Paquito",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 88,
+      "mythic": 95
+    },
+    "banPriorityByRank": {
+      "epic": 59,
+      "legend": 65,
+      "mythic": 73
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "cecilion",
+      "obsidia",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "phoveus",
+    "name": "Phoveus",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 79,
+      "mythic": 79
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "benedetta",
+      "harith",
+      "hirara"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "roger",
+    "name": "Roger",
+    "roles": [
+      "Fighter",
+      "Marksman"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 82,
+      "mythic": 76
+    },
+    "banPriorityByRank": {
+      "epic": 41,
+      "legend": 35,
+      "mythic": 29
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "hirara",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "valentina",
+      "wanwan",
+      "chip",
+      "khufra",
+      "yve"
+    ]
+  },
+  {
+    "id": "silvanna",
+    "name": "Silvanna",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 22,
+      "mythic": 16
+    },
+    "counters": [
+      "fanny",
+      "joy",
+      "ling",
+      "hirara",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "HYBRID",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 86,
+      "mythic": 93
+    },
+    "banPriorityByRank": {
+      "epic": 64,
+      "legend": 70,
+      "mythic": 78
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "hanabi",
+      "obsidia",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "sun",
+    "name": "Sun",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 41,
+      "legend": 35,
+      "mythic": 29
+    },
+    "counters": [
+      "hylos",
+      "belerick",
+      "uranus",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "terizla",
+    "name": "Terizla",
+    "roles": [
+      "Fighter",
+      "Tank"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 45,
+      "legend": 45,
+      "mythic": 45
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "angela"
+    ]
+  },
+  {
+    "id": "thamuz",
+    "name": "Thamuz",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP",
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "x_borg",
+    "name": "X.Borg",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "HYBRID",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "hylos",
+      "belerick",
+      "esmeralda",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "valentina",
+      "chip",
+      "yve"
+    ]
+  },
+  {
+    "id": "yin",
+    "name": "Yin",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 35,
+      "legend": 35,
+      "mythic": 35
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "yu_zhong",
+    "name": "Yu Zhong",
+    "roles": [
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "terizla",
+      "thamuz",
+      "ruby",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "angela"
+    ]
+  },
+  {
+    "id": "zilong",
+    "name": "Zilong",
+    "roles": [
+      "Fighter",
+      "Assassin"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 69,
+      "legend": 64,
+      "mythic": 58
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "aamon",
+    "name": "Aamon",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "benedetta",
+    "name": "Benedetta",
+    "roles": [
+      "Assassin",
+      "Fighter"
+    ],
+    "lanes": [
+      "EXP"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 84,
+      "mythic": 91
+    },
+    "banPriorityByRank": {
+      "epic": 39,
+      "legend": 45,
+      "mythic": 53
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "fanny",
+    "name": "Fanny",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 2,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 93,
+      "mythic": 100
+    },
+    "banPriorityByRank": {
+      "epic": 84,
+      "legend": 90,
+      "mythic": 98
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "cecilion",
+      "xavier",
+      "aurora"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "marcel",
+      "angela"
+    ]
+  },
+  {
+    "id": "gusion",
+    "name": "Gusion",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle",
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 88,
+      "mythic": 95
+    },
+    "banPriorityByRank": {
+      "epic": 54,
+      "legend": 60,
+      "mythic": 68
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "obsidia",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "angela"
+    ]
+  },
+  {
+    "id": "hanzo",
+    "name": "Hanzo",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 78,
+      "mythic": 78
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "harley",
+    "name": "Harley",
+    "roles": [
+      "Assassin",
+      "Mage"
+    ],
+    "lanes": [
+      "Jungle",
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 5,
+    "powerSpike": "EARLY",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "eudora",
+      "aurora",
+      "xavier",
+      "cecilion",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "hayabusa",
+    "name": "Hayabusa",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 50,
+      "legend": 50,
+      "mythic": 50
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "helcurt",
+    "name": "Helcurt",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle",
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "EARLY",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "eudora",
+      "aurora",
+      "xavier",
+      "cecilion",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "hirara",
+    "name": "Hirara",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 90,
+      "mythic": 97
+    },
+    "banPriorityByRank": {
+      "epic": 69,
+      "legend": 75,
+      "mythic": 83
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "joy",
+    "name": "Joy",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 91,
+      "mythic": 98
+    },
+    "banPriorityByRank": {
+      "epic": 74,
+      "legend": 80,
+      "mythic": 88
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "xavier",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "marcel",
+      "angela"
+    ]
+  },
+  {
+    "id": "julian",
+    "name": "Julian",
+    "roles": [
+      "Assassin",
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle",
+      "EXP"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 87,
+      "mythic": 94
+    },
+    "banPriorityByRank": {
+      "epic": 54,
+      "legend": 60,
+      "mythic": 68
+    },
+    "counters": [
+      "terizla",
+      "yu_zhong",
+      "ruby",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "karina",
+    "name": "Karina",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "eudora",
+      "aurora",
+      "layla",
+      "miya",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "lancelot",
+    "name": "Lancelot",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 87,
+      "mythic": 87
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "ling",
+    "name": "Ling",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 91,
+      "mythic": 98
+    },
+    "banPriorityByRank": {
+      "epic": 79,
+      "legend": 85,
+      "mythic": 93
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "marcel",
+      "angela"
+    ]
+  },
+  {
+    "id": "natalia",
+    "name": "Natalia",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle",
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "EARLY",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "eudora",
+      "aurora",
+      "xavier",
+      "cecilion",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "nolan",
+    "name": "Nolan",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 86,
+      "mythic": 93
+    },
+    "banPriorityByRank": {
+      "epic": 44,
+      "legend": 50,
+      "mythic": 58
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "saber",
+    "name": "Saber",
+    "roles": [
+      "Assassin"
+    ],
+    "lanes": [
+      "Jungle",
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 75,
+      "mythic": 69
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "eudora",
+      "harith",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "selena",
+    "name": "Selena",
+    "roles": [
+      "Assassin",
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 87,
+      "mythic": 94
+    },
+    "banPriorityByRank": {
+      "epic": 54,
+      "legend": 60,
+      "mythic": 68
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "suyou",
+    "name": "Suyou",
+    "roles": [
+      "Assassin",
+      "Fighter"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 86,
+      "mythic": 93
+    },
+    "banPriorityByRank": {
+      "epic": 49,
+      "legend": 55,
+      "mythic": 63
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia",
+      "cecilion",
+      "wanwan",
+      "beatrix"
+    ],
+    "synergies": [
+      "valentina",
+      "chip",
+      "khufra",
+      "yve",
+      "chou"
+    ]
+  },
+  {
+    "id": "yi_sun_shin",
+    "name": "Yi Sun-shin",
+    "roles": [
+      "Assassin",
+      "Marksman"
+    ],
+    "lanes": [
+      "Jungle"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 78,
+      "mythic": 78
+    },
+    "banPriorityByRank": {
+      "epic": 25,
+      "legend": 25,
+      "mythic": 25
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "balmond",
+      "thamuz",
+      "terizla",
+      "yu_zhong",
+      "lukas",
+      "wanwan"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "franco"
+    ]
+  },
+  {
+    "id": "cecilion",
+    "name": "Cecilion",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 50,
+      "legend": 50,
+      "mythic": 50
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "chang_e",
+    "name": "Chang'e",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "cyclops",
+    "name": "Cyclops",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "eudora",
+    "name": "Eudora",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "EARLY",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "hanabi",
+      "yu_zhong",
+      "terizla",
+      "lukas"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "franco"
+    ]
+  },
+  {
+    "id": "gord",
+    "name": "Gord",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 75,
+      "mythic": 69
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "harith",
+    "name": "Harith",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "irithel",
+      "wanwan",
+      "obsidia",
+      "beatrix"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "angela"
+    ]
+  },
+  {
+    "id": "kadita",
+    "name": "Kadita",
+    "roles": [
+      "Mage",
+      "Assassin"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "kagura",
+    "name": "Kagura",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 85,
+      "mythic": 92
+    },
+    "banPriorityByRank": {
+      "epic": 34,
+      "legend": 40,
+      "mythic": 48
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "lunox",
+    "name": "Lunox",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "luo_yi",
+    "name": "Luo Yi",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 35,
+      "legend": 35,
+      "mythic": 35
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "lylia",
+    "name": "Lylia",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "nana",
+    "name": "Nana",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "novaria",
+    "name": "Novaria",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 35,
+      "legend": 35,
+      "mythic": 35
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "odette",
+    "name": "Odette",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "atlas",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "pharsa",
+    "name": "Pharsa",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 88,
+      "legend": 88,
+      "mythic": 88
+    },
+    "banPriorityByRank": {
+      "epic": 60,
+      "legend": 60,
+      "mythic": 60
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "atlas",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "vale",
+    "name": "Vale",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "valentina",
+    "name": "Valentina",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 90,
+      "legend": 90,
+      "mythic": 90
+    },
+    "banPriorityByRank": {
+      "epic": 75,
+      "legend": 75,
+      "mythic": 75
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "paquito"
+    ]
+  },
+  {
+    "id": "valir",
+    "name": "Valir",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "vexana",
+    "name": "Vexana",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "xavier",
+    "name": "Xavier",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 7,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 87,
+      "mythic": 87
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "yve",
+    "name": "Yve",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 89,
+      "legend": 89,
+      "mythic": 89
+    },
+    "banPriorityByRank": {
+      "epic": 65,
+      "legend": 65,
+      "mythic": 65
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "paquito"
+    ]
+  },
+  {
+    "id": "zetian",
+    "name": "Zetian",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 88,
+      "legend": 88,
+      "mythic": 88
+    },
+    "banPriorityByRank": {
+      "epic": 65,
+      "legend": 65,
+      "mythic": 65
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "atlas"
+    ]
+  },
+  {
+    "id": "zhask",
+    "name": "Zhask",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "zhuxin",
+    "name": "Zhuxin",
+    "roles": [
+      "Mage"
+    ],
+    "lanes": [
+      "Mid"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 88,
+      "legend": 88,
+      "mythic": 88
+    },
+    "banPriorityByRank": {
+      "epic": 60,
+      "legend": 60,
+      "mythic": 60
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "wanwan",
+      "obsidia"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou"
+    ]
+  },
+  {
+    "id": "beatrix",
+    "name": "Beatrix",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 50,
+      "legend": 50,
+      "mythic": 50
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal",
+      "lolita"
+    ]
+  },
+  {
+    "id": "brody",
+    "name": "Brody",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "bruno",
+    "name": "Bruno",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 25,
+      "legend": 25,
+      "mythic": 25
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "clint",
+    "name": "Clint",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "granger",
+    "name": "Granger",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 22,
+      "mythic": 16
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "hanabi",
+    "name": "Hanabi",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 77,
+      "mythic": 71
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "irithel",
+    "name": "Irithel",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 77,
+      "legend": 72,
+      "mythic": 66
+    },
+    "banPriorityByRank": {
+      "epic": 21,
+      "legend": 15,
+      "mythic": 9
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "ixia",
+    "name": "Ixia",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 85,
+      "legend": 85,
+      "mythic": 85
+    },
+    "banPriorityByRank": {
+      "epic": 45,
+      "legend": 45,
+      "mythic": 45
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "karrie",
+    "name": "Karrie",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 2,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "hylos",
+      "belerick",
+      "uranus",
+      "gatotkaca",
+      "khufra",
+      "atlas"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "kimmy",
+    "name": "Kimmy",
+    "roles": [
+      "Marksman",
+      "Mage"
+    ],
+    "lanes": [
+      "Mid",
+      "Gold"
+    ],
+    "damageType": "HYBRID",
+    "ccScore": 4,
+    "powerSpike": "EARLY",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 78,
+      "mythic": 78
+    },
+    "banPriorityByRank": {
+      "epic": 20,
+      "legend": 20,
+      "mythic": 20
+    },
+    "counters": [
+      "balmond",
+      "thamuz",
+      "terizla",
+      "yu_zhong",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "chou",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "layla",
+    "name": "Layla",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 2,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 73,
+      "legend": 68,
+      "mythic": 62
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "lesley",
+    "name": "Lesley",
+    "roles": [
+      "Marksman",
+      "Assassin"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 78,
+      "mythic": 72
+    },
+    "banPriorityByRank": {
+      "epic": 28,
+      "legend": 22,
+      "mythic": 16
+    },
+    "counters": [
+      "wanwan",
+      "obsidia",
+      "beatrix",
+      "melissa",
+      "yu_zhong",
+      "terizla"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "lolita"
+    ]
+  },
+  {
+    "id": "melissa",
+    "name": "Melissa",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal",
+      "edith"
+    ]
+  },
+  {
+    "id": "miya",
+    "name": "Miya",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 3,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 75,
+      "legend": 70,
+      "mythic": 64
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "moskov",
+    "name": "Moskov",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 79,
+      "legend": 74,
+      "mythic": 68
+    },
+    "banPriorityByRank": {
+      "epic": 24,
+      "legend": 18,
+      "mythic": 12
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "natan",
+    "name": "Natan",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 4,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "obsidia",
+    "name": "Obsidia",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 88,
+      "legend": 88,
+      "mythic": 88
+    },
+    "banPriorityByRank": {
+      "epic": 60,
+      "legend": 60,
+      "mythic": 60
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "atlas"
+    ]
+  },
+  {
+    "id": "popol_and_kupa",
+    "name": "Popol and Kupa",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Jungle",
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 78,
+      "legend": 78,
+      "mythic": 78
+    },
+    "banPriorityByRank": {
+      "epic": 22,
+      "legend": 22,
+      "mythic": 22
+    },
+    "counters": [
+      "yu_zhong",
+      "terizla",
+      "lukas",
+      "cici"
+    ],
+    "synergies": [
+      "khufra",
+      "chip",
+      "tigreal"
+    ]
+  },
+  {
+    "id": "wanwan",
+    "name": "Wanwan",
+    "roles": [
+      "Marksman"
+    ],
+    "lanes": [
+      "Gold"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": false,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 90,
+      "mythic": 97
+    },
+    "banPriorityByRank": {
+      "epic": 64,
+      "legend": 70,
+      "mythic": 78
+    },
+    "counters": [
+      "hylos",
+      "belerick",
+      "uranus",
+      "gatotkaca",
+      "khufra",
+      "atlas"
+    ],
+    "synergies": [
+      "chip",
+      "khufra",
+      "chou",
+      "tigreal",
+      "atlas"
+    ]
+  },
+  {
+    "id": "angela",
+    "name": "Angela",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 91,
+      "legend": 86,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 51,
+      "legend": 45,
+      "mythic": 39
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "gusion"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "gusion"
+    ]
+  },
+  {
+    "id": "carmilla",
+    "name": "Carmilla",
+    "roles": [
+      "Support",
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 35,
+      "legend": 35,
+      "mythic": 35
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "gusion"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "chip",
+    "name": "Chip",
+    "roles": [
+      "Support",
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 83,
+      "legend": 90,
+      "mythic": 97
+    },
+    "banPriorityByRank": {
+      "epic": 59,
+      "legend": 65,
+      "mythic": 73
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "hirara"
+    ]
+  },
+  {
+    "id": "diggie",
+    "name": "Diggie",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 35,
+      "legend": 35,
+      "mythic": 35
+    },
+    "counters": [
+      "tigreal",
+      "atlas",
+      "khufra",
+      "franco",
+      "aurora"
+    ],
+    "synergies": [
+      "fanny",
+      "ling",
+      "joy",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "estes",
+    "name": "Estes",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 5,
+    "powerSpike": "LATE",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 79,
+      "mythic": 73
+    },
+    "banPriorityByRank": {
+      "epic": 31,
+      "legend": 25,
+      "mythic": 19
+    },
+    "counters": [
+      "pharsa",
+      "xavier",
+      "yve",
+      "cecilion"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "yu_zhong"
+    ]
+  },
+  {
+    "id": "faramis",
+    "name": "Faramis",
+    "roles": [
+      "Support",
+      "Mage"
+    ],
+    "lanes": [
+      "Mid",
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 80,
+      "legend": 80,
+      "mythic": 80
+    },
+    "banPriorityByRank": {
+      "epic": 30,
+      "legend": 30,
+      "mythic": 30
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "gusion",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "chip",
+      "khufra"
+    ]
+  },
+  {
+    "id": "floryn",
+    "name": "Floryn",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 5,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 87,
+      "legend": 82,
+      "mythic": 76
+    },
+    "banPriorityByRank": {
+      "epic": 41,
+      "legend": 35,
+      "mythic": 29
+    },
+    "counters": [
+      "pharsa",
+      "xavier",
+      "yve"
+    ],
+    "synergies": [
+      "fanny",
+      "ling",
+      "joy",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "kaja",
+    "name": "Kaja",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 9,
+    "powerSpike": "EARLY",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 82,
+      "legend": 82,
+      "mythic": 82
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy",
+      "benedetta"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "kalea",
+    "name": "Kalea",
+    "roles": [
+      "Support",
+      "Fighter"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "EARLY",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 86,
+      "legend": 86,
+      "mythic": 86
+    },
+    "banPriorityByRank": {
+      "epic": 55,
+      "legend": 55,
+      "mythic": 55
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "chip"
+    ]
+  },
+  {
+    "id": "lolita",
+    "name": "Lolita",
+    "roles": [
+      "Support",
+      "Tank"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 8,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 85,
+      "legend": 80,
+      "mythic": 74
+    },
+    "banPriorityByRank": {
+      "epic": 36,
+      "legend": 30,
+      "mythic": 24
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "moskov"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "wanwan",
+      "beatrix"
+    ]
+  },
+  {
+    "id": "marcel",
+    "name": "Marcel",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 9,
+    "powerSpike": "MID",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 88,
+      "mythic": 95
+    },
+    "banPriorityByRank": {
+      "epic": 64,
+      "legend": 70,
+      "mythic": 78
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "joy"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "valentina",
+      "wanwan"
+    ]
+  },
+  {
+    "id": "mathilda",
+    "name": "Mathilda",
+    "roles": [
+      "Support",
+      "Assassin"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "PHYSICAL",
+    "ccScore": 7,
+    "powerSpike": "EARLY",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 84,
+      "legend": 84,
+      "mythic": 84
+    },
+    "banPriorityByRank": {
+      "epic": 40,
+      "legend": 40,
+      "mythic": 40
+    },
+    "counters": [
+      "miya",
+      "layla",
+      "obsidia"
+    ],
+    "synergies": [
+      "fanny",
+      "joy",
+      "ling",
+      "chip",
+      "khufra"
+    ]
+  },
+  {
+    "id": "rafaela",
+    "name": "Rafaela",
+    "roles": [
+      "Support"
+    ],
+    "lanes": [
+      "Roam"
+    ],
+    "damageType": "MAGIC",
+    "ccScore": 6,
+    "powerSpike": "EARLY",
+    "firstPickSafe": true,
+    "metaScoreByRank": {
+      "epic": 81,
+      "legend": 76,
+      "mythic": 70
+    },
+    "banPriorityByRank": {
+      "epic": 26,
+      "legend": 20,
+      "mythic": 14
+    },
+    "counters": [
+      "fanny",
+      "ling",
+      "gusion"
+    ],
+    "synergies": [
+      "fanny",
+      "ling",
+      "joy",
+      "wanwan"
+    ]
+  }
+]
