@@ -1,0 +1,9 @@
+{
+  "dataVersion": 1,
+  "patchLabel": "S42 · Disember 2026",
+  "minAppVersionCode": 1,
+  "heroesUrl": "https://raw.githubusercontent.com/zfzariff2-oss/mldraft-data/main/heroes.json",
+  "heroesSha256": "ef71c6491f32bac4e1539cc11a46f46765baf7c18599439e6ea6dc725a9355c2",
+  "iconsZipUrl": "https://raw.githubusercontent.com/zfzariff2-oss/mldraft-data/main/icons.zip",
+  "notes": "Data asas 133 hero untuk musim S42. Kemas kini akan dimuat turun daripada GitHub Raw."
+}
